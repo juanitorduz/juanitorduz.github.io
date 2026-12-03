@@ -6,8 +6,15 @@
     <description>Recent content on Dr. Juan Camilo Orduz</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From Forecasts to Policies: Inventory Planning with Lead Times</title>
+      <link>/forecast_to_policy/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/forecast_to_policy/</guid>
+      <description>&lt;p&gt;In the first post, &lt;a href=&#34;https://juanitorduz.github.io/forecast_to_decision/&#34;&gt;“From Forecasts to Decisions: Inventory Planning with Probabilistic Programming”&lt;/a&gt;, we studied the following situation: selling a single product and deciding today how many units to order for each of the next &lt;span class=&#34;math inline&#34;&gt;\(15\)&lt;/span&gt; days. The basis for decisions was a probabilistic demand model. However, that was not enough information to make a decision. The reason was that under-forecasting has a different cost from over-forecasting. Hence, we had to account for that asymmetry. To do so, we had to work out the explicit form of the loss function we wanted to use for our decision-making process. The main idea was to choose the orders that minimize a loss with two unit costs: a holding cost per unit left over and a lost margin per unit of demand that we cannot serve. Once the loss function was defined, we passed all the posterior predictive samples of the demand model to an inventory simulator and chose the orders that minimize the loss. This allowed us to also use the uncertainty of the demand model to make a decision.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Gauss-Bonnet Theorem with geomstats</title>
       <link>/gauss_bonnet_geomstats/</link>
